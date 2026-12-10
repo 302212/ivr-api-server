@@ -1,8 +1,9 @@
-
+ 
 {
   "name": "ivr-api-server",
-  "version": "1.0.0",
-  "description": "Gemini AI telephone assistant for Yemot Hamashiach IVR",
+  "version": "2.0.0",
+  "description": "Gemini IVR assistant for Yemot Hamashiach",
+  "type": "module",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js"
@@ -15,9 +16,6 @@
     "@google-cloud/text-to-speech": "^6.2.0",
     "express": "^5.1.0",
     "helmet": "^8.1.0",
-    "morgan": "^1.10.1",
-    "pg": "^8.16.3",
-    "multer": "^2.0.2"
+    "pg": "^8.16.3"
   }
 }
- 
